@@ -1,8 +1,14 @@
-
-***
-Name
-
-***
-Position
-
-***
+| Name                   | Position | Category (internal/ external) | Role in Project                              | Expectations                                                                          | Contact information          |
+|------------------------|----------|--------------------------------|-----------------------------------------------|---------------------------------------------------------------------------------------|--------------------------------|
+| Ghulam Mustafa Zafar   | Student  | Internal                       | Project Manager, Developer, Project Lead       | - Works on backend development                                                       | mustafazafer999@gmail.com    |
+|                        |          |                                |                                               | - Makes sure all requirements are clear and timely documented                        |                              |
+|                        |          |                                |                                               | - Makes sure we are not lagging behind time                                         |                              |
+| Iqra Manzoor           | Student  | Internal                       | Developer, NLP expert                         | - Develop Responsive UI                                                               | iqramanzoor137@gmail.com     |
+|                        |          |                                |                                               | - Makes sure changings are not affecting the overall performance of system          |                              |
+|                        |          |                                |                                               | - Works on effective use of text representation methods                             |                              |
+| M. Taimur Abid         | Student  | Internal                       | Developer, QA Manager                         | - Develop UI                                                                          | Taimurabid23@gmail.com      |
+|                        |          |                                |                                               | - Make sure responsive UI and ensures quality                                        |                              |
+| Dr. Faisal Cheema      | Assistant Professor | Internal                | Supervisor                                    | - Guide the team towards the development of the project                             | Faisal.cheema@nu.edu.pk      |
+|                        |          |                                |                                               | - Provides mentoring                                                                  |                              |
+| FYP panel Members      |          | Internal                       | FYP Evaluator                                 | - Evaluate the quality of work                                                       | amna.irum@nu.edu.pk (Panel Moderator) |
+|                        |          |                                |                                               | - Verifies if all committed requirements are met                                     |                              |
