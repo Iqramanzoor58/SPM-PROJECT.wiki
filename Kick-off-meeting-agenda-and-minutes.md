@@ -6,6 +6,7 @@
 **Date/time:** 21/2/2023 – 3:00 PM to 5:30 PM (2.5 hrs meeting) Participants: Ghulam Mustafa, Muhammad Taimur, Iqra Manzoor Phone call-in number: +923225633777, +923316164593
 
 **Project Description:** 
+
 AI-Journalist is a platform that provides daily news with semantic visualizations. News is generated based on current trends that are gathered from twitter and provide a news article with semantic and sentiment analysis. Modern approach to journalism does provide any semantic and sentiment visualization and we are providing a platform that would provide enrich user experience for news reading as a single page solution where users can get the most information regarding any trending topic. To solve all the issues mentioned, we are using twitter for trends and tweets that will be used to gather information on trends and NLP techniques are used for gatheri1n3g information for news. This report contains the underline design for our project and discusses the architectural approach used as well as the use case of our project.
 
 **Purpose:** 
